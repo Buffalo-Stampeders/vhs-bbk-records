@@ -143,7 +143,7 @@ const SECNAME = Object.fromEntries(SECTIONS);
 function prepare(rows){
   rows.forEach(r=>{
     r.who = r.player || r.opponent || r.coach || '';
-    r.hay = [r.who, r.category, r.season, r.date_text, r.value_text, r.result, SECNAME[r.section], r.note, r.live?'live':''].filter(Boolean).join(' ').toLowerCase();
+    r.hay = [r.who, r.category, r.season, r.date_text, r.value_text, r.result, SECNAME[r.section], r.note, r.live?'active live':''].filter(Boolean).join(' ').toLowerCase();
   });
   const seen = {};
   rows.forEach(r=>{ if(r.rank) return; const k=r.section+'|'+r.category; seen[k]=(seen[k]||0)+1; r.rank=seen[k]; });
@@ -227,8 +227,8 @@ function cell(r,key){
   if(key==='result') return v ? `<span class="${v==='Won'?'result-w':'result-l'}">${v}</span>` : '';
   if(key==='season' && v==='(unlabeled)') return `<span class="note">season not given</span>`;
   if(key==='season' && v==='(total)') return `<span class="note">total</span>`;
-  if(key==='player'||key==='opponent'||key==='coach') return `<span class="name">${hl(v)}</span>`+(r.live?'<span class="chip">Live</span>':'')+(r.unmatched?' <span class="note">new — verify name</span>':'');
-  if(key==='season' && r.live && r.section==='team_season') return hl(v)+'<span class="chip">Live</span>';
+  if(key==='player'||key==='opponent'||key==='coach') return `<span class="name">${hl(v)}</span>`+(r.live?'<span class="chip">Active</span>':'')+(r.unmatched?' <span class="note">new — verify name</span>':'');
+  if(key==='season' && r.live && r.section==='team_season') return hl(v)+'<span class="chip">Active</span>';
   if(key==='rank') return v;
   return hl(v==null?'':v);
 }
@@ -304,7 +304,7 @@ function renderNotes(){
 function renderSeason(){
   const v=$('#seasonview'); v.hidden=false;
   const cur=LIVE.seasons.filter(s=>!LIVE.config||s.season>(LIVE.config.bookThrough||'2025-2026')).slice(-1)[0];
-  if(!cur){ v.innerHTML='<div class="empty">No live season data yet. The MaxPreps sync fills this in once the 2026-27 season starts (November 1).</div>'; return; }
+  if(!cur){ v.innerHTML='<div class="empty">No active season data yet. The MaxPreps sync fills this in once the 2026-27 season starts (November 1).</div>'; return; }
   const d=RecordsEngine.seasonDerived(cur, LIVE.config||{});
   const T=cur.teamTotals||{};
   let h=`<div class="kpis"><span><b>${cur.record.wins}-${cur.record.losses}</b>Record</span><span><b>${cur.games.length}</b>Games</span><span><b>${T.pts??'–'}</b>Points</span><span><b>${T.gp?fmtAvg(T.pts/T.gp):'–'}</b>Avg</span><span><b>${d.districtTourneyWins}</b>District tourney W</span><span><b>${d.stateGames}</b>State series games</span><span class="note" style="align-self:end">MaxPreps sync ${new Date(cur.scrapedAt).toLocaleString()}</span></div>`;
@@ -328,7 +328,7 @@ function applyLive(){
     DATA=RecordsEngine.merge(BASE.map(r=>Object.assign({},r)), res);
     prepare(DATA);
     const chip=$('#m-live');
-    if(res.liveSeasons.length){ const cur=LIVE.seasons.find(s=>s.season===res.liveSeasons[res.liveSeasons.length-1]); chip.hidden=false; chip.innerHTML='<b>'+res.rows.length+'</b> live · '+esc(cur.season)+' synced '+new Date(cur.scrapedAt).toLocaleDateString(); }
+    if(res.liveSeasons.length){ const cur=LIVE.seasons.find(s=>s.season===res.liveSeasons[res.liveSeasons.length-1]); chip.hidden=false; chip.innerHTML='<b>'+res.rows.length+'</b> active · '+esc(cur.season)+' synced '+new Date(cur.scrapedAt).toLocaleDateString(); }
     else chip.hidden=true;
     headerStats(); fillSelects(); render();
   }catch(e){ console.error('live merge failed', e); }
