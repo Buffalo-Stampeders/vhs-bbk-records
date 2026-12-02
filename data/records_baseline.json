@@ -410491,6 +410491,19 @@
  {
   "section": "alltime",
   "category": "All-Time Record vs.",
+  "opponent": "Dynamic Prep",
+  "wins": 0,
+  "losses": 0,
+  "value": 0,
+  "value_text": "0-0",
+  "games": 0,
+  "pct": 0.0,
+  "note": "opponent added 12/1/2026 (first meeting 11/21/26); record comes from the live season sync",
+  "order": 32697
+ },
+ {
+  "section": "alltime",
+  "category": "All-Time Record vs.",
   "opponent": "Eastside",
   "wins": 0,
   "losses": 2,
@@ -410498,7 +410511,7 @@
   "value_text": "0-2",
   "games": 2,
   "pct": 0.0,
-  "order": 32697
+  "order": 32698
  },
  {
   "section": "alltime",
@@ -410510,7 +410523,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32698
+  "order": 32699
  },
  {
   "section": "alltime",
@@ -410522,7 +410535,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32699
+  "order": 32700
  },
  {
   "section": "alltime",
@@ -410534,7 +410547,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32700
+  "order": 32701
  },
  {
   "section": "alltime",
@@ -410546,7 +410559,7 @@
   "value_text": "6-1",
   "games": 7,
   "pct": 0.857,
-  "order": 32701
+  "order": 32702
  },
  {
   "section": "alltime",
@@ -410558,7 +410571,7 @@
   "value_text": "6-3",
   "games": 9,
   "pct": 0.667,
-  "order": 32702,
+  "order": 32703,
   "note": "Leesburg Eagles \u2014 separate school from The First Academy (Orlando)"
  },
  {
@@ -410571,7 +410584,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32703
+  "order": 32704
  },
  {
   "section": "alltime",
@@ -410583,7 +410596,7 @@
   "value_text": "1-3",
   "games": 4,
   "pct": 0.25,
-  "order": 32704
+  "order": 32705
  },
  {
   "section": "alltime",
@@ -410595,7 +410608,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32705
+  "order": 32706
  },
  {
   "section": "alltime",
@@ -410607,7 +410620,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32706
+  "order": 32707
  },
  {
   "section": "alltime",
@@ -410619,7 +410632,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32707
+  "order": 32708
  },
  {
   "section": "alltime",
@@ -410631,7 +410644,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32708
+  "order": 32709
  },
  {
   "section": "alltime",
@@ -410643,7 +410656,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32709
+  "order": 32710
  },
  {
   "section": "alltime",
@@ -410655,7 +410668,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32710
+  "order": 32711
  },
  {
   "section": "alltime",
@@ -410667,7 +410680,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32711
+  "order": 32712
  },
  {
   "section": "alltime",
@@ -410679,7 +410692,7 @@
   "value_text": "0-3",
   "games": 3,
   "pct": 0.0,
-  "order": 32712
+  "order": 32713
  },
  {
   "section": "alltime",
@@ -410691,7 +410704,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32713
+  "order": 32714
  },
  {
   "section": "alltime",
@@ -410703,7 +410716,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32714
+  "order": 32715
  },
  {
   "section": "alltime",
@@ -410715,7 +410728,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32715
+  "order": 32716
  },
  {
   "section": "alltime",
@@ -410727,7 +410740,7 @@
   "value_text": "3-2",
   "games": 5,
   "pct": 0.6,
-  "order": 32716
+  "order": 32717
  },
  {
   "section": "alltime",
@@ -410739,7 +410752,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32717
+  "order": 32718
  },
  {
   "section": "alltime",
@@ -410751,7 +410764,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32718
+  "order": 32719
  },
  {
   "section": "alltime",
@@ -410763,7 +410776,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32719
+  "order": 32720
  },
  {
   "section": "alltime",
@@ -410776,7 +410789,7 @@
   "value": 0,
   "value_text": "0-1",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32720
+  "order": 32721
  },
  {
   "section": "alltime",
@@ -410789,7 +410802,7 @@
   "value": 1,
   "value_text": "1-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32721
+  "order": 32722
  },
  {
   "section": "alltime",
@@ -410801,7 +410814,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32722
+  "order": 32723
  },
  {
   "section": "alltime",
@@ -410814,7 +410827,7 @@
   "value": 1,
   "value_text": "1-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32723
+  "order": 32724
  },
  {
   "section": "alltime",
@@ -410827,7 +410840,7 @@
   "value": 1,
   "value_text": "1-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32724
+  "order": 32725
  },
  {
   "section": "alltime",
@@ -410839,7 +410852,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32725
+  "order": 32726
  },
  {
   "section": "alltime",
@@ -410851,7 +410864,7 @@
   "value_text": "2-1",
   "games": 3,
   "pct": 0.667,
-  "order": 32726
+  "order": 32727
  },
  {
   "section": "alltime",
@@ -410863,7 +410876,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32727
+  "order": 32728
  },
  {
   "section": "alltime",
@@ -410875,7 +410888,7 @@
   "value_text": "5-0",
   "games": 5,
   "pct": 1.0,
-  "order": 32728
+  "order": 32729
  },
  {
   "section": "alltime",
@@ -410887,7 +410900,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32729
+  "order": 32730
  },
  {
   "section": "alltime",
@@ -410899,7 +410912,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32730
+  "order": 32731
  },
  {
   "section": "alltime",
@@ -410911,7 +410924,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32731
+  "order": 32732
  },
  {
   "section": "alltime",
@@ -410924,7 +410937,7 @@
   "value": 1,
   "value_text": "1-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32732
+  "order": 32733
  },
  {
   "section": "alltime",
@@ -410936,7 +410949,7 @@
   "value_text": "4-2",
   "games": 6,
   "pct": 0.667,
-  "order": 32733
+  "order": 32734
  },
  {
   "section": "alltime",
@@ -410948,7 +410961,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32734
+  "order": 32735
  },
  {
   "section": "alltime",
@@ -410960,7 +410973,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32735
+  "order": 32736
  },
  {
   "section": "alltime",
@@ -410972,7 +410985,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32736
+  "order": 32737
  },
  {
   "section": "alltime",
@@ -410984,7 +410997,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32737
+  "order": 32738
  },
  {
   "section": "alltime",
@@ -410996,7 +411009,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32738
+  "order": 32739
  },
  {
   "section": "alltime",
@@ -411009,7 +411022,7 @@
   "value": 1,
   "value_text": "1-1",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32739
+  "order": 32740
  },
  {
   "section": "alltime",
@@ -411021,7 +411034,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32740
+  "order": 32741
  },
  {
   "section": "alltime",
@@ -411033,7 +411046,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32741
+  "order": 32742
  },
  {
   "section": "alltime",
@@ -411045,7 +411058,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32742
+  "order": 32743
  },
  {
   "section": "alltime",
@@ -411057,7 +411070,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32743
+  "order": 32744
  },
  {
   "section": "alltime",
@@ -411069,7 +411082,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32744
+  "order": 32745
  },
  {
   "section": "alltime",
@@ -411081,7 +411094,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32745
+  "order": 32746
  },
  {
   "section": "alltime",
@@ -411093,7 +411106,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32746
+  "order": 32747
  },
  {
   "section": "alltime",
@@ -411105,7 +411118,7 @@
   "value_text": "14-1",
   "games": 15,
   "pct": 0.933,
-  "order": 32747
+  "order": 32748
  },
  {
   "section": "alltime",
@@ -411117,7 +411130,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32748
+  "order": 32749
  },
  {
   "section": "alltime",
@@ -411130,7 +411143,7 @@
   "value": 2,
   "value_text": "2-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32749
+  "order": 32750
  },
  {
   "section": "alltime",
@@ -411142,7 +411155,7 @@
   "value_text": "0-2",
   "games": 2,
   "pct": 0.0,
-  "order": 32750
+  "order": 32751
  },
  {
   "section": "alltime",
@@ -411154,7 +411167,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32751
+  "order": 32752
  },
  {
   "section": "alltime",
@@ -411166,7 +411179,7 @@
   "value_text": "0-2",
   "games": 2,
   "pct": 0.0,
-  "order": 32752
+  "order": 32753
  },
  {
   "section": "alltime",
@@ -411178,7 +411191,7 @@
   "value_text": "14-15",
   "games": 29,
   "pct": 0.483,
-  "order": 32753
+  "order": 32754
  },
  {
   "section": "alltime",
@@ -411190,7 +411203,7 @@
   "value_text": "0-2",
   "games": 2,
   "pct": 0.0,
-  "order": 32754
+  "order": 32755
  },
  {
   "section": "alltime",
@@ -411202,7 +411215,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32755
+  "order": 32756
  },
  {
   "section": "alltime",
@@ -411214,7 +411227,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32756
+  "order": 32757
  },
  {
   "section": "alltime",
@@ -411227,7 +411240,7 @@
   "value": 1,
   "value_text": "1-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32757
+  "order": 32758
  },
  {
   "section": "alltime",
@@ -411239,7 +411252,7 @@
   "value_text": "0-2",
   "games": 2,
   "pct": 0.0,
-  "order": 32758
+  "order": 32759
  },
  {
   "section": "alltime",
@@ -411251,7 +411264,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32759
+  "order": 32760
  },
  {
   "section": "alltime",
@@ -411263,7 +411276,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32760
+  "order": 32761
  },
  {
   "section": "alltime",
@@ -411275,7 +411288,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32761
+  "order": 32762
  },
  {
   "section": "alltime",
@@ -411287,7 +411300,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32762
+  "order": 32763
  },
  {
   "section": "alltime",
@@ -411299,7 +411312,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32763
+  "order": 32764
  },
  {
   "section": "alltime",
@@ -411311,7 +411324,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32764
+  "order": 32765
  },
  {
   "section": "alltime",
@@ -411324,7 +411337,7 @@
   "value": 0,
   "value_text": "0-1",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32765
+  "order": 32766
  },
  {
   "section": "alltime",
@@ -411336,7 +411349,7 @@
   "value_text": "3-1",
   "games": 4,
   "pct": 0.75,
-  "order": 32766
+  "order": 32767
  },
  {
   "section": "alltime",
@@ -411348,7 +411361,7 @@
   "value_text": "1-2",
   "games": 3,
   "pct": 0.333,
-  "order": 32767
+  "order": 32768
  },
  {
   "section": "alltime",
@@ -411360,7 +411373,7 @@
   "value_text": "2-1",
   "games": 3,
   "pct": 0.667,
-  "order": 32768
+  "order": 32769
  },
  {
   "section": "alltime",
@@ -411373,7 +411386,7 @@
   "value": 2,
   "value_text": "2-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32769
+  "order": 32770
  },
  {
   "section": "alltime",
@@ -411385,7 +411398,7 @@
   "value_text": "2-2",
   "games": 4,
   "pct": 0.5,
-  "order": 32770
+  "order": 32771
  },
  {
   "section": "alltime",
@@ -411397,7 +411410,7 @@
   "value_text": "0-2",
   "games": 2,
   "pct": 0.0,
-  "order": 32771
+  "order": 32772
  },
  {
   "section": "alltime",
@@ -411409,7 +411422,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32772
+  "order": 32773
  },
  {
   "section": "alltime",
@@ -411421,7 +411434,7 @@
   "value_text": "4-2",
   "games": 6,
   "pct": 0.667,
-  "order": 32773
+  "order": 32774
  },
  {
   "section": "alltime",
@@ -411433,7 +411446,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32774
+  "order": 32775
  },
  {
   "section": "alltime",
@@ -411445,7 +411458,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32775
+  "order": 32776
  },
  {
   "section": "alltime",
@@ -411457,7 +411470,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32776
+  "order": 32777
  },
  {
   "section": "alltime",
@@ -411469,7 +411482,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32777
+  "order": 32778
  },
  {
   "section": "alltime",
@@ -411481,7 +411494,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32778
+  "order": 32779
  },
  {
   "section": "alltime",
@@ -411493,7 +411506,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32779
+  "order": 32780
  },
  {
   "section": "alltime",
@@ -411505,7 +411518,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32780
+  "order": 32781
  },
  {
   "section": "alltime",
@@ -411517,7 +411530,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32781
+  "order": 32782
  },
  {
   "section": "alltime",
@@ -411529,7 +411542,7 @@
   "value_text": "3-0",
   "games": 3,
   "pct": 1.0,
-  "order": 32782
+  "order": 32783
  },
  {
   "section": "alltime",
@@ -411541,7 +411554,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32783
+  "order": 32784
  },
  {
   "section": "alltime",
@@ -411553,7 +411566,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32784
+  "order": 32785
  },
  {
   "section": "alltime",
@@ -411565,7 +411578,7 @@
   "value_text": "0-4",
   "games": 4,
   "pct": 0.0,
-  "order": 32785
+  "order": 32786
  },
  {
   "section": "alltime",
@@ -411578,7 +411591,7 @@
   "value": 0,
   "value_text": "0-1",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32786
+  "order": 32787
  },
  {
   "section": "alltime",
@@ -411590,7 +411603,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32787
+  "order": 32788
  },
  {
   "section": "alltime",
@@ -411602,7 +411615,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32788
+  "order": 32789
  },
  {
   "section": "alltime",
@@ -411614,7 +411627,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32789
+  "order": 32790
  },
  {
   "section": "alltime",
@@ -411626,7 +411639,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32790
+  "order": 32791
  },
  {
   "section": "alltime",
@@ -411638,7 +411651,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32791
+  "order": 32792
  },
  {
   "section": "alltime",
@@ -411650,7 +411663,7 @@
   "value_text": "2-1",
   "games": 3,
   "pct": 0.667,
-  "order": 32792
+  "order": 32793
  },
  {
   "section": "alltime",
@@ -411662,7 +411675,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32793
+  "order": 32794
  },
  {
   "section": "alltime",
@@ -411674,7 +411687,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32794
+  "order": 32795
  },
  {
   "section": "alltime",
@@ -411686,7 +411699,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32795
+  "order": 32796
  },
  {
   "section": "alltime",
@@ -411698,7 +411711,7 @@
   "value_text": "4-13",
   "games": 17,
   "pct": 0.235,
-  "order": 32796
+  "order": 32797
  },
  {
   "section": "alltime",
@@ -411711,7 +411724,7 @@
   "value": 2,
   "value_text": "2-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32797
+  "order": 32798
  },
  {
   "section": "alltime",
@@ -411723,7 +411736,7 @@
   "value_text": "1-2",
   "games": 3,
   "pct": 0.333,
-  "order": 32798
+  "order": 32799
  },
  {
   "section": "alltime",
@@ -411735,7 +411748,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32799
+  "order": 32800
  },
  {
   "section": "alltime",
@@ -411747,7 +411760,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32800
+  "order": 32801
  },
  {
   "section": "alltime",
@@ -411759,7 +411772,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32801
+  "order": 32802
  },
  {
   "section": "alltime",
@@ -411771,7 +411784,7 @@
   "value_text": "6-0",
   "games": 6,
   "pct": 1.0,
-  "order": 32802
+  "order": 32803
  },
  {
   "section": "alltime",
@@ -411783,7 +411796,7 @@
   "value_text": "25-4",
   "games": 29,
   "pct": 0.862,
-  "order": 32803
+  "order": 32804
  },
  {
   "section": "alltime",
@@ -411795,7 +411808,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32804
+  "order": 32805
  },
  {
   "section": "alltime",
@@ -411807,7 +411820,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32805
+  "order": 32806
  },
  {
   "section": "alltime",
@@ -411819,7 +411832,7 @@
   "value_text": "7-4",
   "games": 11,
   "pct": 0.636,
-  "order": 32806
+  "order": 32807
  },
  {
   "section": "alltime",
@@ -411831,7 +411844,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32807
+  "order": 32808
  },
  {
   "section": "alltime",
@@ -411843,7 +411856,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32808
+  "order": 32809
  },
  {
   "section": "alltime",
@@ -411855,7 +411868,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32809
+  "order": 32810
  },
  {
   "section": "alltime",
@@ -411867,7 +411880,7 @@
   "value_text": "2-3",
   "games": 5,
   "pct": 0.4,
-  "order": 32810
+  "order": 32811
  },
  {
   "section": "alltime",
@@ -411879,7 +411892,7 @@
   "value_text": "2-1",
   "games": 3,
   "pct": 0.667,
-  "order": 32811
+  "order": 32812
  },
  {
   "section": "alltime",
@@ -411891,7 +411904,7 @@
   "value_text": "1-3",
   "games": 4,
   "pct": 0.25,
-  "order": 32812
+  "order": 32813
  },
  {
   "section": "alltime",
@@ -411904,7 +411917,7 @@
   "value": 0,
   "value_text": "0-1",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32813
+  "order": 32814
  },
  {
   "section": "alltime",
@@ -411917,7 +411930,7 @@
   "value": 1,
   "value_text": "1-0",
   "note": "added 10/29/2026 from MaxPreps history (missing from 3.14.2026 book)",
-  "order": 32814
+  "order": 32815
  },
  {
   "section": "alltime",
@@ -411929,7 +411942,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32815
+  "order": 32816
  },
  {
   "section": "alltime",
@@ -411941,7 +411954,7 @@
   "value_text": "2-0",
   "games": 2,
   "pct": 1.0,
-  "order": 32816,
+  "order": 32817,
   "note": "Orlando Royals \u2014 separate school from First Academy (Leesburg)"
  },
  {
@@ -411954,7 +411967,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32817
+  "order": 32818
  },
  {
   "section": "alltime",
@@ -411966,7 +411979,7 @@
   "value_text": "23-19",
   "games": 42,
   "pct": 0.548,
-  "order": 32818
+  "order": 32819
  },
  {
   "section": "alltime",
@@ -411978,7 +411991,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32819
+  "order": 32820
  },
  {
   "section": "alltime",
@@ -411990,7 +412003,7 @@
   "value_text": "21-9",
   "games": 30,
   "pct": 0.7,
-  "order": 32820
+  "order": 32821
  },
  {
   "section": "alltime",
@@ -412002,7 +412015,7 @@
   "value_text": "1-2",
   "games": 3,
   "pct": 0.333,
-  "order": 32821
+  "order": 32822
  },
  {
   "section": "alltime",
@@ -412014,7 +412027,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32822
+  "order": 32823
  },
  {
   "section": "alltime",
@@ -412026,7 +412039,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32823
+  "order": 32824
  },
  {
   "section": "alltime",
@@ -412038,7 +412051,7 @@
   "value_text": "4-0",
   "games": 4,
   "pct": 1.0,
-  "order": 32824
+  "order": 32825
  },
  {
   "section": "alltime",
@@ -412050,7 +412063,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32825
+  "order": 32826
  },
  {
   "section": "alltime",
@@ -412062,7 +412075,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32826
+  "order": 32827
  },
  {
   "section": "alltime",
@@ -412074,7 +412087,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32827
+  "order": 32828
  },
  {
   "section": "alltime",
@@ -412086,7 +412099,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32828
+  "order": 32829
  },
  {
   "section": "alltime",
@@ -412098,7 +412111,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32829
+  "order": 32830
  },
  {
   "section": "alltime",
@@ -412110,7 +412123,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32830
+  "order": 32831
  },
  {
   "section": "alltime",
@@ -412122,7 +412135,7 @@
   "value_text": "1-3",
   "games": 4,
   "pct": 0.25,
-  "order": 32831
+  "order": 32832
  },
  {
   "section": "alltime",
@@ -412134,7 +412147,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32832
+  "order": 32833
  },
  {
   "section": "alltime",
@@ -412146,7 +412159,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32833
+  "order": 32834
  },
  {
   "section": "alltime",
@@ -412158,7 +412171,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32834
+  "order": 32835
  },
  {
   "section": "alltime",
@@ -412170,7 +412183,7 @@
   "value_text": "0-1",
   "games": 1,
   "pct": 0.0,
-  "order": 32835
+  "order": 32836
  },
  {
   "section": "alltime",
@@ -412182,7 +412195,7 @@
   "value_text": "21-17",
   "games": 38,
   "pct": 0.553,
-  "order": 32836
+  "order": 32837
  },
  {
   "section": "alltime",
@@ -412194,7 +412207,7 @@
   "value_text": "2-2",
   "games": 4,
   "pct": 0.5,
-  "order": 32837
+  "order": 32838
  },
  {
   "section": "alltime",
@@ -412206,7 +412219,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32838
+  "order": 32839
  },
  {
   "section": "alltime",
@@ -412218,7 +412231,7 @@
   "value_text": "2-3",
   "games": 5,
   "pct": 0.4,
-  "order": 32839
+  "order": 32840
  },
  {
   "section": "alltime",
@@ -412230,7 +412243,7 @@
   "value_text": "1-1",
   "games": 2,
   "pct": 0.5,
-  "order": 32840
+  "order": 32841
  },
  {
   "section": "alltime",
@@ -412242,7 +412255,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32841
+  "order": 32842
  },
  {
   "section": "alltime",
@@ -412254,7 +412267,7 @@
   "value_text": "1-0",
   "games": 1,
   "pct": 1.0,
-  "order": 32842
+  "order": 32843
  },
  {
   "section": "coaching",
@@ -412266,7 +412279,7 @@
   "value": 230,
   "value_text": "230-87",
   "pct": 0.723,
-  "order": 32843
+  "order": 32844
  },
  {
   "section": "coaching",
@@ -412278,7 +412291,7 @@
   "value": 1,
   "value_text": "1-1",
   "pct": 0.5,
-  "order": 32844
+  "order": 32845
  },
  {
   "section": "coaching",
@@ -412290,7 +412303,7 @@
   "value": 2,
   "value_text": "2-0",
   "pct": 1.0,
-  "order": 32845
+  "order": 32846
  },
  {
   "section": "coaching",
@@ -412302,7 +412315,7 @@
   "value": 52,
   "value_text": "52-58",
   "pct": 0.473,
-  "order": 32846
+  "order": 32847
  },
  {
   "section": "coaching",
@@ -412314,7 +412327,7 @@
   "value": 55,
   "value_text": "55-46",
   "pct": 0.545,
-  "order": 32847
+  "order": 32848
  },
  {
   "section": "coaching",
@@ -412326,7 +412339,7 @@
   "value": 11,
   "value_text": "11-15",
   "pct": 0.423,
-  "order": 32848
+  "order": 32849
  },
  {
   "section": "coaching",
@@ -412338,7 +412351,7 @@
   "value": 5,
   "value_text": "5-18",
   "pct": 0.217,
-  "order": 32849
+  "order": 32850
  },
  {
   "section": "coaching",
@@ -412347,15 +412360,6 @@
   "value": 9,
   "value_text": "9",
   "season": "(total)",
-  "order": 32850
- },
- {
-  "section": "coaching",
-  "category": "Coaching District Championships",
-  "coach": "Colt McDowell",
-  "value": null,
-  "value_text": "\u2713",
-  "season": "2016-2017",
   "order": 32851
  },
  {
@@ -412364,7 +412368,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2018-2019",
+  "season": "2016-2017",
   "order": 32852
  },
  {
@@ -412373,7 +412377,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2019-2020",
+  "season": "2018-2019",
   "order": 32853
  },
  {
@@ -412382,7 +412386,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2020-2021",
+  "season": "2019-2020",
   "order": 32854
  },
  {
@@ -412391,7 +412395,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2021-2022",
+  "season": "2020-2021",
   "order": 32855
  },
  {
@@ -412400,7 +412404,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2022-2023",
+  "season": "2021-2022",
   "order": 32856
  },
  {
@@ -412409,7 +412413,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2023-2024",
+  "season": "2022-2023",
   "order": 32857
  },
  {
@@ -412418,7 +412422,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2024-2025",
+  "season": "2023-2024",
   "order": 32858
  },
  {
@@ -412427,8 +412431,17 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2025-2026",
+  "season": "2024-2025",
   "order": 32859
+ },
+ {
+  "section": "coaching",
+  "category": "Coaching District Championships",
+  "coach": "Colt McDowell",
+  "value": null,
+  "value_text": "\u2713",
+  "season": "2025-2026",
+  "order": 32860
  },
  {
   "section": "coaching",
@@ -412437,15 +412450,6 @@
   "value": 2,
   "value_text": "2",
   "season": "(total)",
-  "order": 32860
- },
- {
-  "section": "coaching",
-  "category": "Coaching District Championships",
-  "coach": "Dave Krakoff",
-  "value": null,
-  "value_text": "\u2713",
-  "season": "2012-2013",
   "order": 32861
  },
  {
@@ -412454,8 +412458,17 @@
   "coach": "Dave Krakoff",
   "value": null,
   "value_text": "\u2713",
-  "season": "2013-2014",
+  "season": "2012-2013",
   "order": 32862
+ },
+ {
+  "section": "coaching",
+  "category": "Coaching District Championships",
+  "coach": "Dave Krakoff",
+  "value": null,
+  "value_text": "\u2713",
+  "season": "2013-2014",
+  "order": 32863
  },
  {
   "section": "coaching",
@@ -412464,15 +412477,6 @@
   "value": 6,
   "value_text": "6",
   "season": "(total)",
-  "order": 32863
- },
- {
-  "section": "coaching",
-  "category": "Coaching Regional Championships",
-  "coach": "Colt McDowell",
-  "value": null,
-  "value_text": "\u2713",
-  "season": "2016-2017",
   "order": 32864
  },
  {
@@ -412481,7 +412485,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2018-2019",
+  "season": "2016-2017",
   "order": 32865
  },
  {
@@ -412490,7 +412494,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2022-2023",
+  "season": "2018-2019",
   "order": 32866
  },
  {
@@ -412499,7 +412503,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2023-2024",
+  "season": "2022-2023",
   "order": 32867
  },
  {
@@ -412508,7 +412512,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2024-2025",
+  "season": "2023-2024",
   "order": 32868
  },
  {
@@ -412517,8 +412521,17 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2025-2026",
+  "season": "2024-2025",
   "order": 32869
+ },
+ {
+  "section": "coaching",
+  "category": "Coaching Regional Championships",
+  "coach": "Colt McDowell",
+  "value": null,
+  "value_text": "\u2713",
+  "season": "2025-2026",
+  "order": 32870
  },
  {
   "section": "coaching",
@@ -412527,15 +412540,6 @@
   "value": 10,
   "value_text": "10",
   "season": "(total)",
-  "order": 32870
- },
- {
-  "section": "coaching",
-  "category": "Coaching State Playoff Appearances",
-  "coach": "Colt McDowell",
-  "value": null,
-  "value_text": "\u2713",
-  "season": "2015-2016",
   "order": 32871
  },
  {
@@ -412544,7 +412548,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2016-2017",
+  "season": "2015-2016",
   "order": 32872
  },
  {
@@ -412553,7 +412557,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2017-2018",
+  "season": "2016-2017",
   "order": 32873
  },
  {
@@ -412562,7 +412566,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2018-2019",
+  "season": "2017-2018",
   "order": 32874
  },
  {
@@ -412571,7 +412575,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2019-2020",
+  "season": "2018-2019",
   "order": 32875
  },
  {
@@ -412580,7 +412584,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2021-2022",
+  "season": "2019-2020",
   "order": 32876
  },
  {
@@ -412589,7 +412593,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2022-2023",
+  "season": "2021-2022",
   "order": 32877
  },
  {
@@ -412598,7 +412602,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2023-2024",
+  "season": "2022-2023",
   "order": 32878
  },
  {
@@ -412607,7 +412611,7 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2024-2025",
+  "season": "2023-2024",
   "order": 32879
  },
  {
@@ -412616,8 +412620,17 @@
   "coach": "Colt McDowell",
   "value": null,
   "value_text": "\u2713",
-  "season": "2025-2026",
+  "season": "2024-2025",
   "order": 32880
+ },
+ {
+  "section": "coaching",
+  "category": "Coaching State Playoff Appearances",
+  "coach": "Colt McDowell",
+  "value": null,
+  "value_text": "\u2713",
+  "season": "2025-2026",
+  "order": 32881
  },
  {
   "section": "coaching",
@@ -412626,15 +412639,6 @@
   "value": 3,
   "value_text": "3",
   "season": "(total)",
-  "order": 32881
- },
- {
-  "section": "coaching",
-  "category": "Coaching State Playoff Appearances",
-  "coach": "Dave Krakoff",
-  "value": null,
-  "value_text": "\u2713",
-  "season": "2011-2012",
   "order": 32882
  },
  {
@@ -412643,7 +412647,7 @@
   "coach": "Dave Krakoff",
   "value": null,
   "value_text": "\u2713",
-  "season": "2012-2013",
+  "season": "2011-2012",
   "order": 32883
  },
  {
@@ -412652,8 +412656,17 @@
   "coach": "Dave Krakoff",
   "value": null,
   "value_text": "\u2713",
-  "season": "2013-2014",
+  "season": "2012-2013",
   "order": 32884
+ },
+ {
+  "section": "coaching",
+  "category": "Coaching State Playoff Appearances",
+  "coach": "Dave Krakoff",
+  "value": null,
+  "value_text": "\u2713",
+  "season": "2013-2014",
+  "order": 32885
  },
  {
   "section": "coaching",
@@ -412662,7 +412675,7 @@
   "value": 1,
   "value_text": "1",
   "season": "(total)",
-  "order": 32885
+  "order": 32886
  },
  {
   "section": "coaching",
@@ -412671,6 +412684,6 @@
   "value": null,
   "value_text": "\u2713",
   "season": "2010-2011",
-  "order": 32886
+  "order": 32887
  }
 ]
