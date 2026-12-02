@@ -57,5 +57,9 @@
   "Betzer Logan": "Logan Betzer",
   "Ezekial Williamson": "Ezekiel Williamsonbey"
  },
- "playerAliasesNote": "MaxPreps name -> record-book name. A 'season|name' key applies to that season only (MaxPreps lists Nasir Mann's 2020-21 season under Tre Mann)."
+ "playerAliasesNote": "MaxPreps name -> record-book name. A 'season|name' key applies to that season only (MaxPreps lists Nasir Mann's 2020-21 season under Tre Mann).",
+ "activePlayers": [
+  "Jomar Bernard"
+ ],
+ "activePlayersNote": "Players still on the roster who have no stats this season yet (e.g. injured); their career rows show the Active chip. Remove a name once he records stats or leaves the team."
 }

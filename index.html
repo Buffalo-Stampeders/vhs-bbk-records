@@ -442,7 +442,7 @@ function cell(r,key){
   if(key==='result') return v ? `<span class="${v==='Won'?'result-w':'result-l'}">${v}</span>` : '';
   if(key==='season' && v==='(unlabeled)') return `<span class="note">season not given</span>`;
   if(key==='season' && v==='(total)') return `<span class="note">total</span>`;
-  if(key==='player'||key==='opponent'||key==='coach') return `<span class="name">${hl(v)}</span>`+(r.live?'<span class="chip">Active</span>':'')+(r.unmatched?' <span class="note">new — verify name</span>':'');
+  if(key==='player'||key==='opponent'||key==='coach') return `<span class="name">${hl(v)}</span>`+(isActive(r)?'<span class="chip">Active</span>':'')+(r.unmatched?' <span class="note">new — verify name</span>':'');
   if(key==='season' && r.live && r.section==='team_season') return hl(v)+'<span class="chip">Active</span>';
   if(key==='rank') return v;
   return hl(v==null?'':v);
@@ -457,12 +457,14 @@ function sortRows(rows, sec){
     return String(x).localeCompare(String(y),undefined,{numeric:true})*m; });
 }
 document.getElementById('disclaimer').textContent='Due to lost records and potential inaccuracies, these stats are based on the complete knowledge of all statistics available as of '+new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'.';
+// in-season rows, plus career rows of players listed in config.activePlayers (on the roster but no stats yet, e.g. injured)
+function isActive(r){ return !!r.live || (r.section==='career' && !!(LIVE.config&&LIVE.config.activePlayers||[]).includes(r.player)); }
 const PAGE=100; state.expanded=state.expanded||{};
 function table(rows, sec, gkey){
   const cols=COLS[sec];
   const all=sortRows(rows,sec); const limit=(gkey&&state.expanded[gkey])?all.length:PAGE; const shown=all.slice(0,limit);
   let h='<div class="tablewrap"><table><thead><tr>'+cols.map(([k,l,cls])=>`<th class="${cls||''}"><button type="button" data-key="${k}" data-dir="${state.sort&&state.sort[0]===k?state.sort[1]:''}">${l}</button></th>`).join('')+'</tr></thead><tbody>';
-  shown.forEach(r=>{ h+='<tr'+(r.live?' class="live"':'')+'>'+cols.map(([k,l,cls])=>`<td class="${cls||''}${k==='rank'?' rank':''}">${cell(r,k)}</td>`).join('')+'</tr>'; });
+  shown.forEach(r=>{ h+='<tr'+(isActive(r)?' class="live"':'')+'>'+cols.map(([k,l,cls])=>`<td class="${cls||''}${k==='rank'?' rank':''}">${cell(r,k)}</td>`).join('')+'</tr>'; });
   h+='</tbody></table></div>';
   if(all.length>limit) h+=`<div class="more"><button type="button" class="morebtn" data-group="${esc(gkey)}">Show all ${all.length.toLocaleString()} entries</button><span>Showing the top ${limit}</span></div>`;
   return h;
